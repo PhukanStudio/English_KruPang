@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>English Class · ทบทวนก่อนสอบกลางภาค</title>
+<meta name="claude:search" content="Interactive English exam-review lessons for Thai students: past simple, present perfect, present perfect continuous, present simple passive, present continuous, for and since, will vs be going to, past continuous, superlatives, vocabulary, error identification, and reading comprehension.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;700&family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6e5;--dot:#ecdcb8;--card:#fff;--ink:#1d2340;--mut:#5b6384;--ok:#12a574;--bad:#e8454b;--sun:#ffc531;--soft:#fff0c9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15172b;--dot:#23264a;--card:#222645;--ink:#f6f1e6;--mut:#aab0d0;--soft:#2f3358}}
+:root[data-theme="dark"]{--bg:#15172b;--dot:#23264a;--card:#222645;--ink:#f6f1e6;--mut:#aab0d0;--soft:#2f3358}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 "Noto Sans Thai",system-ui,sans-serif;color:var(--ink);background:var(--bg) radial-gradient(var(--dot) 1.3px,transparent 1.4px) 0 0/24px 24px;min-height:100vh}
+h1,h2,h3,.bt{font-family:"Mali","Noto Sans Thai",system-ui,sans-serif}
+main{max-width:960px;margin:0 auto;padding:18px 16px 60px}
+button{font:inherit;color:inherit;cursor:pointer}
+.bt{border:3px solid var(--ink);background:var(--sun);color:#1d2340;border-radius:16px;padding:10px 18px;font-weight:700;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.bt:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}.bt:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
+.bt.g{background:var(--card);color:var(--ink)}.bt.ok{background:var(--ok);color:#fff}
+.bt:disabled{opacity:.45;cursor:not-allowed}
+.hero{position:relative;overflow:hidden;border:3px solid var(--ink);border-radius:28px;background:linear-gradient(135deg,#ff7a59,#ffb347 55%,#ffd86b);color:#1d2340;padding:28px 24px 26px;box-shadow:7px 7px 0 var(--ink)}
+.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.05;margin:0 0 6px}
+.hero p{margin:0 0 14px;font-weight:600;max-width:560px}
+.hero .fl{position:absolute;font-size:44px;animation:fl 5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(8deg)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip2{background:#fff;border:2.5px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:600;font-size:14px}
+h2{font-size:26px;margin:30px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.card{position:relative;text-align:left;background:var(--card);border:3px solid var(--ink);border-radius:22px;padding:0;overflow:hidden;box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-2px,-3px) rotate(-.6deg);box-shadow:8px 8px 0 var(--ink)}
+.card .top{background:var(--c);padding:12px 16px;font-size:40px;line-height:1;border-bottom:3px solid var(--ink);display:flex;justify-content:space-between;align-items:center}
+.card .bd{padding:10px 16px 14px}.card b{font-family:"Mali",sans-serif;font-size:19px;display:block;line-height:1.3}
+.card small{color:var(--mut)}
+.top{color:#1d2340}
+.bar{height:14px;border:3px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);transition:width .4s}
+.tl{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.tl span{flex:1 1 90px;text-align:center;border:2.5px solid var(--ink);border-radius:12px;padding:3px 6px;font-size:13px;font-weight:600;background:var(--card);opacity:.55}
+.tl span.on{opacity:1;background:var(--sun);color:#1d2340;box-shadow:2px 2px 0 var(--ink)}
+.hd{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.hd h1{font-size:clamp(24px,5vw,36px);margin:0;flex:1}
+.tabs{display:flex;gap:10px;margin:8px 0 16px}
+.tabs .bt{flex:1}.tabs .bt:not(.on){background:var(--card);color:var(--ink)}
+.fact{background:var(--card);border:3px solid var(--ink);border-radius:20px;padding:14px 18px;margin:0 0 14px;box-shadow:4px 4px 0 var(--ink);white-space:pre-line;font-weight:600;font-size:18px}
+.fact:first-child{background:var(--soft)}
+.fact .th{margin-top:8px;padding-top:8px;border-top:2px dashed var(--mut);color:var(--mut);font-weight:400;font-size:16px}
+.passage{background:var(--soft);border:3px solid var(--ink);border-radius:20px;padding:16px 18px;margin:12px 0;box-shadow:4px 4px 0 var(--ink);font-size:18px}
+.passage small{display:block;color:var(--mut);margin-top:6px}
+.tag{display:inline-block;background:var(--sun);color:#1d2340;border:2px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;margin-bottom:8px}
+.q{font-size:clamp(20px,4.4vw,26px);margin:10px 0 14px;line-height:1.45}
+.cnt{margin:8px 0 0;font-weight:600;color:var(--mut)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.opt,.chip{border:3px solid var(--ink);border-radius:18px;background:var(--card);padding:12px 16px;text-align:left;font-weight:600;font-size:18px;box-shadow:3px 3px 0 var(--ink);display:flex;gap:12px;align-items:center;transition:transform .12s}
+.opt:hover:not(:disabled),.chip:hover:not(:disabled){transform:translateY(-2px);background:var(--soft)}
+.opt b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--sun);color:#1d2340;border:2.5px solid var(--ink);flex:none;font-family:"Mali",sans-serif}
+.chip{justify-content:center}
+.good{background:var(--ok)!important;color:#fff!important;animation:pop .35s}.badc{background:var(--bad)!important;color:#fff!important;animation:shk .35s}
+@keyframes pop{50%{transform:scale(1.06)}}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.blank{display:inline-block;min-width:96px;text-align:center;border-bottom:4px solid var(--ink);color:var(--ok);font-weight:800;padding:0 6px}
+.fb{margin:16px 0 8px;font-family:"Mali",sans-serif;font-weight:700;font-size:20px;min-height:32px}
+.zone{min-height:68px;border:3px dashed var(--ink);border-radius:18px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;background:var(--card);margin-bottom:12px}
+.tile{border:3px solid var(--ink);border-radius:14px;background:#fff;color:#1d2340;padding:6px 14px;font-weight:700;font-size:19px;box-shadow:2px 2px 0 var(--ink)}
+.tile.pt{background:var(--sun);min-width:46px;text-align:center}
+.tile:disabled{opacity:.25;box-shadow:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.res{text-align:center;background:var(--card);border:3px solid var(--ink);border-radius:28px;padding:26px 18px;box-shadow:7px 7px 0 var(--ink);position:relative;overflow:hidden}
+.res h1{font-size:34px;margin:8px 0 0}.res .pc{font-size:56px;font-family:"Mali",sans-serif;font-weight:700}
+.res svg{animation:pop .8s}
+.cf{position:fixed;top:-40px;font-size:28px;pointer-events:none;animation:fall 2.6s linear forwards;z-index:9}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+.md{position:fixed;inset:0;background:#0007;display:grid;place-items:center;z-index:20;padding:16px}
+.md>div{background:var(--card);border:3px solid var(--ink);border-radius:24px;padding:22px;max-width:360px;width:100%;box-shadow:6px 6px 0 var(--ink)}
+.md input{width:100%;font:inherit;font-size:18px;padding:10px 14px;border:3px solid var(--ink);border-radius:14px;margin:10px 0;background:var(--bg);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+const T=[
+{id:"past",sec:"Grammar",ico:"🕰️",name:"Past Simple",th:"อดีตกาลธรรมดา (พื้นฐาน)",col:"#ffb199",
+facts:[["The simple past describes actions that happened and ended in the past.","อดีตกาลธรรมดา ใช้กับเหตุการณ์ที่เกิดและจบไปแล้ว"],
+["+  Subject + V2 + O.\n−  Subject + did not + V1 + O.\n?  Did + Subject + V1 + O?","บวก: กริยาช่อง 2 · ปฏิเสธ: did not + กริยาช่อง 1 · คำถาม: Did นำหน้า แล้วตามด้วยกริยาช่อง 1"],
+["Spelling:  watch → watched · like → liked\nstudy → studied · stop → stopped","ทั่วไปเติม -ed · ลงท้าย e เติม -d · พยัญชนะ+y เปลี่ยนเป็น -ied · ซ้ำตัวท้ายแล้วเติม -ed"],
+["I played soccer. · He ate lunch.\nShe didn’t read news. · Did they study art?","ตัวอย่างประโยคจากสไลด์"]],
+mcq:[["Choose the past form of “study”.","studied","studyed","studdied","studys"],["Which sentence is correct?","He didn’t eat lunch.","He didn’t ate lunch.","He not eat lunch.","He doesn’t ate lunch."],["___ she read the news?","Did","Does","Was","Has"],["Choose the past form of “stop”.","stopped","stoped","stopd","stoping"]],
+err:[["หาจุดผิด: She (A) didn’t (B) ate (C) lunch yesterday.","(C) ate → eat","(A) She","(B) didn’t","(D) yesterday"],["หาจุดผิด: Did (A) they (B) studied (C) art last week?","(C) studied → study","(A) Did","(B) they","(D) last week"]],
+fill:[["We ___ tea yesterday. (drink)","drank","drink","drunk","drinks"],["It ___ noise last night. (make)","made","make","makes","maked"],["They didn’t ___ art. (study)","study","studied","studies","studying"]],
+ord:["I played soccer.","Did you watch TV?"]},
+
+{id:"perf",sec:"Grammar",ico:"🎯",name:"Present Perfect",th:"ปัจจุบันสมบูรณ์ (หน้า 47, 49)",col:"#ffd36b",
+facts:[["The present perfect describes past actions with a connection to now.","ใช้กับเหตุการณ์ในอดีตที่เชื่อมโยงถึงปัจจุบัน"],
+["+  S + have/has + V3\n−  S + have/has + not + V3\n?  Have/Has + S + V3?","V3 คือกริยาช่องที่ 3 (past participle)"],
+["I, we, you, they → have\nHe, she, it → has","ประธานพหูพจน์ใช้ have · he/she/it ใช้ has"],
+["Signal words: already · ever · just · yet · for · since","คำสัญญาณ: เรียบร้อยแล้ว · เคย · เพิ่งจะ · ยัง · เป็นเวลา · ตั้งแต่"]],
+mcq:[["Choose the correct sentence.","She has studied.","She have studied.","She has study.","She is studied."],["Which word is a signal word for the present perfect?","already","tomorrow","yesterday","last night"],["Choose the negative sentence.","It hasn’t stopped.","It haven’t stopped.","It not has stopped.","It hasn’t stop."],["Choose the correct question.","Have they left?","Has they left?","Have they leave?","Did they left?"]],
+err:[["หาจุดผิด: He (A) have (B) finished (C) his homework.","(B) have → has","(A) He","(C) finished","(D) homework"],["หาจุดผิด: Have (A) she (B) eaten (C) lunch yet?","(A) Have → Has","(B) she","(C) eaten","(D) yet"]],
+fill:[["We ___ finished.","have","has","had","are"],["He ___ arrived.","has","have","is","do"],["I have ___ lunch. (eat)","eaten","ate","eat","eating"]],
+ord:["She has studied.","Have they left?"]},
+
+{id:"perf_c",sec:"Grammar",ico:"⏱️",name:"Present Perfect Continuous",th:"ปัจจุบันสมบูรณ์ต่อเนื่อง (หน้า 50–51)",col:"#c8f7c5",
+facts:[["Present Perfect Continuous shows an action that started in the past and is still continuing now.","ใช้กับเหตุการณ์ที่เริ่มในอดีตและยังดำเนินต่อเนื่องมาถึงตอนนี้ (เน้นระยะเวลา)"],
+["+  S + have/has + been + V-ing\n−  S + have/has + not + been + V-ing\n?  Have/Has + S + been + V-ing?","โครงสร้าง: have/has + been + กริยาเติม -ing"],
+["Examples:\nShe has been studying for two hours.\nThey haven’t been waiting long.\nHas he been working here since 2020?","ตัวอย่างประโยคจากบทเรียน Unit 8"]],
+mcq:[["Choose the correct sentence.","She has been studying.","She has been study.","She have been studying.","She is been studying."],["Choose the negative sentence.","They haven’t been waiting long.","They hasn’t been waiting long.","They not been waiting.","They haven’t be waiting."],["Choose the correct question.","Has he been working here?","Have he been working here?","Is he been working here?","Did he been working?"]],
+err:[["หาจุดผิด: We (A) has (B) been (C) living here for five years.","(B) has → have","(A) We","(C) been","(D) five years"],["หาจุดผิด: She (A) has (B) been (C) read all morning.","(C) read → reading","(A) She","(B) has","(D) morning"]],
+fill:[["I ___ been waiting for an hour.","have","has","am","was"],["He has ___ running all morning.","been","be","being","was"],["Have they ___ practicing?","been","be","being","are"]],
+ord:["She has been studying.","Has he been working here?"]},
+
+{id:"pass",sec:"Grammar",ico:"📦",name:"Present Simple Passive",th:"ประโยค Passive (หน้า 40–43)",col:"#a8e6cf",
+facts:[["Use the passive when the doer is obvious or not important. We focus on the action or the receiver.","ใช้ passive เมื่อรู้อยู่แล้วว่าใครทำ หรือผู้ทำไม่สำคัญ"],
+["Object + am/is/are + V3","ผู้รับการกระทำขึ้นต้นประโยค + am/is/are + กริยาช่อง 3"],
+["People speak English worldwide.\n→ English is spoken worldwide.\nFarmers grow rice. → Rice is grown.","Active → Passive"],
+["They play football.\n→ Football is played by them.","ถ้าต้องการบอกผู้ทำ ให้ใส่ by + ผู้ทำ"]],
+mcq:[["English ___ in many countries.","is spoken","speaks","is speaking","spoke"],["Make this passive: “Farmers grow rice.”","Rice is grown.","Rice grows.","Rice is grow.","Rice are grown."],["The rooms ___ daily.","are cleaned","is cleaned","clean","are cleaning"],["We use the passive when…","the doer is obvious or not important","we talk about the future","we ask a question","the action is happening now"]],
+err:[["หาจุดผิด: The (A) boxes (B) is (C) delivered by the company.","(B) is → are","(A) The","(C) delivered","(D) company"],["หาจุดผิด: Rice (A) is (B) grow (C) in Thailand.","(B) grow → grown","(A) Rice","(C) in","(D) Thailand"]],
+fill:[["Football ___ played by them.","is","are","was","has"],["Packages ___ delivered by the company.","are","is","am","be"],["Rice is ___ in many countries. (grow)","grown","grew","grow","growing"]],
+ord:["English is spoken worldwide.","The food is cooked by the chef."]},
+
+{id:"pcont",sec:"Grammar",ico:"🏃",name:"Present Continuous",th:"ปัจจุบันกำลังดำเนินอยู่",col:"#9ad1ff",
+facts:[["The present continuous describes actions happening right now.","ใช้กับสิ่งที่กำลังเกิดขึ้นตอนนี้"],
+["+  S + am/is/are + V-ing\n−  S + am/is/are + not + V-ing\n?  Am/Is/Are + S + V-ing?","V-ing คือกริยา + ing"],
+["I am playing. · He isn’t driving.\nAre they cooking?","ตัวอย่างประโยคจากสไลด์"],
+["Time expressions: for · since · all day · all morning · recently · lately · how long","คำบอกเวลาที่พบบ่อย (จากสไลด์)"]],
+mcq:[["Choose the correct sentence.","He is driving.","He driving.","He is drive.","He are driving."],["Choose the negative sentence.","I’m not playing.","I not playing.","I’m not play.","I don’t playing."],["Choose the correct question.","Are they cooking?","Is they cooking?","Do they cooking?","Are they cook?"],["Choose the -ing form of “run”.","running","runing","runs","runned"]],
+err:[["หาจุดผิด: They (A) is (B) cooking (C) dinner now.","(B) is → are","(A) They","(C) cooking","(D) now"],["หาจุดผิด: She (A) isn’t (B) run (C) in the park.","(B) run → running","(A) She","(C) in","(D) park"]],
+fill:[["It ___ barking.","is","are","am","have"],["You are ___. (read)","reading","read","reads","readed"],["We ___ watching TV.","are","is","am","has"]],
+ord:["They are cooking.","Is she running?"]},
+
+{id:"fs",sec:"Grammar",ico:"⏳",name:"For and Since",th:"for กับ since (หน้า 48)",col:"#d7b8ff",
+facts:[["FOR + a period of time\nfor 10 minutes · for a week · for many years","for + ช่วงเวลา (นานเท่าไร)"],
+["SINCE + a starting point\nsince 2010 · since Monday · since I was a child","since + จุดเริ่มต้น (ตั้งแต่เมื่อไร)"],
+["He has worked here since 2015.\nThey have been friends since college.","ตัวอย่างจากสไลด์"],
+["I waited for the bus for 30 minutes.\nWe watched TV for a few hours.","ตัวอย่างจากสไลด์"]],
+mcq:[["He has worked here ___ 2015.","since","for","ago","during"],["Which phrase goes with FOR?","a week","Monday","2010","yesterday"],["Which phrase goes with SINCE?","last year","three months","an hour","ages"],["I waited for the bus ___ 30 minutes.","for","since","from","at"]],
+err:[["หาจุดผิด: I (A) have (B) lived here (C) for 2018.","(C) for → since","(A) I","(B) have","(D) 2018"],["หาจุดผิด: She (A) has (B) waited (C) since two hours.","(C) since → for","(A) She","(B) has","(D) two hours"]],
+fill:[["We watched TV ___ a few hours.","for","since","ago","during"],["She has lived here ___ January.","since","for","ago","during"],["He has studied English ___ high school.","since","for","ago","during"]],
+ord:["He has worked here since 2015.","They have been friends since college."]},
+
+{id:"will",sec:"Reading",ico:"🔮",name:"Will vs. Be going to",th:"will กับ be going to (หน้า 49)",col:"#ffa9c6",
+facts:[["Will: Subject + will + V1 + …\nBe going to: Subject + am/is/are + going to + V1 + …","V1 คือกริยาช่อง 1 (รูปพื้นฐาน)"],
+["WILL: spontaneous decisions · predictions (opinion) · promises, offers, requests · future facts","ตัดสินใจทันที · คาดเดาจากความรู้สึก · สัญญา/เสนอ/ขอร้อง · เรื่องที่แน่นอนในอนาคต"],
+["The phone’s ringing. I’ll get it.\nI think it will be a great movie.\nThe sun will rise tomorrow.","ตัวอย่าง will"],
+["BE GOING TO: plans made before speaking · predictions with evidence · upcoming events","แผนที่คิดไว้ก่อนแล้ว · คาดเดาจากหลักฐานที่เห็น · เหตุการณ์ใกล้จะเกิด"],
+["We’re going to visit Paris next summer.\nLook at those dark clouds; it’s going to rain.","ตัวอย่าง be going to"]],
+passage:{title:"Weekend Plan",text:"Anna has already bought her train ticket. She is going to visit her grandparents on Sunday. Suddenly, her brother drops his books. Anna says, “Don’t worry, I’ll help you pick them up.”",q:"Why does Anna use “is going to visit” for Sunday?"},
+mcq:[["The phone’s ringing. I ___ get it.","will","am going to","going to","would"],["Look at those dark clouds! It ___ rain.","is going to","am going to","are going to","going to"],["We have a plan: we ___ visit Paris next summer.","are going to","am going to","is going to","going to"],["Which sentence is a promise?","I’ll help you with that.","We’re going to visit Paris.","It’s going to rain.","He’s going to be a doctor."]],
+rc:[["Because it is a planned trip","Because it is a sudden offer","Because it is a past event","Because it is a refusal"]],
+fill:[["I think it ___ be a great movie.","will","is going","are going","does"],["He ___ going to be a doctor.","is","are","am","will"],["I will ___ you with that. (help)","help","helped","helps","helping"]],
+ord:["I will help you.","We are going to visit Paris."]},
+
+{id:"pastc",sec:"Reading",ico:"🌧️",name:"Past Continuous",th:"อดีตกำลังดำเนินอยู่ (หน้า 53)",col:"#b5ead7",
+facts:[["The past continuous describes actions happening at a specific time in the past.","ใช้กับสิ่งที่กำลังเกิดอยู่ ณ เวลาใดเวลาหนึ่งในอดีต"],
+["+  S + was/were + V-ing + O.\n−  S + was/were + not + V-ing + O.\n?  Was/Were + S + V-ing + O?","โครงสร้างจากสไลด์"],
+["I, he, she, it → was\nYou, we, they → were","เลือก was หรือ were ตามประธาน"],
+["I was sleeping. · She wasn’t writing.\nWere they talking?","ตัวอย่างประโยคจากสไลด์"]],
+passage:{title:"After School",text:"At 4:30 p.m. yesterday, Tom was riding his bike home while Mia and Leo were talking at the bus stop. It was raining lightly, so everyone opened their umbrellas.",q:"What were Mia and Leo doing at 4:30 p.m.?"},
+mcq:[["Choose the correct sentence.","She was writing.","She were writing.","She was write.","She is writing."],["Choose the negative sentence.","They weren’t talking.","They wasn’t talking.","They not were talking.","They weren’t talk."],["Choose the correct question.","Was it raining?","Were it raining?","Was it rain?","Did it raining?"],["Which verb goes with “You”?","were","was","is","are"]],
+rc:[["They were talking at the bus stop","They were riding bikes","They were sleeping","They were cooking"]],
+fill:[["I ___ sleeping.","was","were","am","is"],["We ___ cooking.","were","was","is","am"],["He was ___. (eat)","eating","eat","eats","ate"]],
+ord:["It was raining.","Were they talking?"]},
+
+{id:"sup",sec:"Reading",ico:"🏆",name:"Superlatives",th:"ระดับสูงสุด (หน้า 57)",col:"#ffe29a",
+facts:[["Superlatives show something at the extreme of a quality, or one item above or below the others in a group.","ใช้บอกว่าสิ่งหนึ่ง “ที่สุด” ในกลุ่ม"],
+["1 syllable: long → longest · tall → tallest\nbig → biggest · hot → hottest · large → largest","พยางค์เดียวเติม -est (ซ้ำตัวท้าย หรือเติม -st ถ้าลงท้าย e)"],
+["2 syllables: happy → happiest · crazy → craziest\nnarrow → narrowest · gentle → gentlest\nhonest → most honest · famous → most famous","ลงท้าย -y เปลี่ยนเป็น -iest · บางคำใช้ most"],
+["3+ syllables: expensive → most expensive\ndangerous → most dangerous · beautiful → most beautiful","3 พยางค์ขึ้นไปใช้ most + คำคุณศัพท์"],
+["Irregular: good → best · bad → worst · many → most\nlittle → least · far → farthest / furthest","คำพิเศษ ต้องจำ"]],
+passage:{title:"School Science Fair",text:"Robot A is the tallest project in the hall, and Robot B is the most expensive. However, the judges chose Robot C as the best because it solved the hardest problem.",q:"Which robot did the judges choose as the best?"},
+mcq:[["long → ___","longest","most long","longer","more longest"],["big → ___","biggest","bigest","most big","bigger"],["expensive → ___","most expensive","expensivest","more expensive","expensiver"],["bad → ___","worst","baddest","most bad","worse"]],
+rc:[["Robot C","Robot A","Robot B","None of them"]],
+fill:[["This is the ___ car. (fast)","fastest","faster","most fast","fastly"],["She is the ___ beautiful girl here.","most","more","much","very"],["Rice is the ___ food. (good)","best","better","goodest","most good"]],
+ord:["He is the tallest.","This is the most dangerous road."]},
+
+{id:"vocab",sec:"Reading",ico:"📚",name:"Vocabulary (Unit 9–12)",th:"คำศัพท์ทบทวน (หน้า 92–95 / 96–99)",col:"#ffd1dc",
+facts:[["Review key academic & reading words in context for Reading Comprehension.","ทบทวนคำศัพท์สำคัญเพื่อใช้อ่านจับใจความในข้อสอบ"],
+["Note: PPTX lists pages 92–95; Parent Letter lists pages 96–99.","หมายเหตุ: ตรวจสอบเลขหน้าในหนังสือเรียนเพิ่มเติมกับครูประจำชั้น"],
+["Helpful clues: context clues · prefixes/suffixes · synonyms in sentences.","ใช้บริบทรอบคำช่วยเดาความหมายเมื่อเจอคำไม่คุ้นเคย"]],
+passage:{title:"Reading Clues",text:"When a passage is difficult, read the sentence before and after the new word. Look for examples or contrasts to understand the main idea.",q:"What should you do when you meet a difficult word?"},
+mcq:[["A synonym of “huge” is ___.","enormous","tiny","narrow","rare"],["“Predict” means to ___.","guess what will happen","forget the past","copy a sentence","stop reading"],["Which word means “safe from harm”?","secure","noisy","fragile","ancient"]],
+rc:[["Read surrounding sentences for clues","Skip the whole passage","Translate only the title","Guess without reading"]],
+fill:[["The museum keeps ___ artifacts. (ancient)","ancient","empty","noisy","rapid"],["Good readers ___ the main idea. (identify)","identify","delete","borrow","fold"]],
+ord:["Read the sentence carefully.","Find the main idea."]}
+];
+
+const $=s=>document.querySelector(s),app=$("#app");
+const sh=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const place=(c,d,p)=>{const a=sh(d);a.splice(p,0,c);return a};
+let best={};try{best=JSON.parse(localStorage.getItem("ec_best")||"{}")}catch(e){}
+const store=()=>{try{localStorage.setItem("ec_best",JSON.stringify(best))}catch(e){}};
+const TIERS=[["cup","#f5b301","ถ้วยทอง",95],["cup","#a9b4c4","ถ้วยเงิน",85],["cup","#c47a3d","ถ้วยทองแดง",75],["🥇",0,"เหรียญทอง",65],["🥈",0,"เหรียญเงิน",50],["🥉",0,"เหรียญทองแดง",0]];
+const tierOf=p=>TIERS.findIndex(t=>p>=t[3]);
+const icon=(i,s=96)=>{const t=TIERS[i];return t[0]=="cup"?`<svg width="${s}" height="${s}" viewBox="0 0 64 64" aria-label="${t[2]}"><path d="M18 8h28v16a14 14 0 0 1-28 0z" fill="${t[1]}" stroke="#1d2340" stroke-width="3"/><path d="M18 12H8c0 10 4 16 12 17M46 12h10c0 10-4 16-12 17" fill="none" stroke="#1d2340" stroke-width="3"/><rect x="28" y="38" width="8" height="10" fill="${t[1]}" stroke="#1d2340" stroke-width="3"/><rect x="19" y="48" width="26" height="9" rx="3" fill="${t[1]}" stroke="#1d2340" stroke-width="3"/><path d="M24 12v11" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg>`:`<span style="font-size:${s*.9}px;line-height:1" aria-label="${t[2]}">${t[0]}</span>`};
+
+let cur,tab,qs,qi,sc,thai=true,done=false;
+
+function home(){
+  cur=null;
+  const card=t=>{const b=best[t.id];return `<button class="card" style="--c:${t.col}" onclick="openT('${t.id}')"><div class="top"><span>${t.ico}</span><span>${b!=null?icon(b,40):""}</span></div><div class="bd"><b>${t.name}</b><small>${t.th}</small></div></button>`};
+  app.innerHTML=`<header class="hero"><span class="fl" style="right:22px;top:14px">✏️</span><span class="fl" style="right:90px;bottom:10px;animation-delay:-2s">⭐</span><span class="fl" style="right:30px;bottom:30px;animation-delay:-3.5s;font-size:34px">📚</span>
+  <h1>English Class</h1><p>ทบทวนก่อนสอบ กลางภาค เทอม 2 · St. Francis Xavier School (P6 Special English Program)</p>
+  <div class="chips"><span class="chip2">📗 Grammar สอบ 23 ธ.ค. 2026 · หน้า 40–43, 47–51 + Error ID</span><span class="chip2">📘 Reading สอบ 21 ธ.ค. 2026 · หน้า 49, 53, 57 · Vocab 92–95 / 96–99 + Comprehension</span></div></header>`+
+  ["Grammar","Reading"].map(s=>`<h2>${s=="Grammar"?"📗":"📘"} ${s}</h2><div class="grid">${T.filter(t=>t.sec==s).map(card).join("")}</div>`).join("");
+  scrollTo(0,0);
+}
+function openT(id){cur=T.find(t=>t.id==id);tab="learn";lesson()}
+function plan(i){const p=["🔥 อุ่นเครื่อง 10’","📖 เรียนรู้ 25’","✍️ ฝึกตาม 25’","🎮 ควิซ 20’","⭐ สรุป 10’"];return `<div class="tl" title="แผนบทเรียน 90 นาที">${p.map((x,k)=>`<span class="${k==i||(k==0&&i==1)?"on":""}">${x}</span>`).join("")}</div>`}
+function head(i){return `<div class="hd"><button class="bt g" onclick="askPw()">🔒 เมนู</button><h1>${cur.ico} ${cur.name}</h1></div>${plan(i)}<div class="tabs"><button class="bt ${tab=="learn"?"on":""}" onclick="tab='learn';lesson()">📖 เรียน</button><button class="bt ${tab=="quiz"?"on":""}" onclick="startQ()">✏️ ฝึก</button></div>`}
+function lesson(){
+  const pHtml=cur.passage?`<div class="passage"><span class="tag">📄 บทอ่านตัวอย่าง (Reading Comprehension)</span><div><b>${cur.passage.title}</b> — ${cur.passage.text}</div><small>คำถาม: ${cur.passage.q}</small></div>`:"";
+  app.innerHTML=head(1)+`<div class="row" style="margin:0 0 14px"><button class="bt g" onclick="thai=!thai;lesson()">🇹🇭 คำอธิบายไทย: ${thai?"เปิด":"ปิด"}</button></div>`+
+  cur.facts.map(f=>`<div class="fact">${f[0]}${thai?`<div class="th">${f[1]}</div>`:""}</div>`).join("")+pHtml+`<div class="row"><button class="bt ok" onclick="startQ()">เริ่มฝึกเลย ➜</button></div>`;
+  scrollTo(0,0);
+}
+function startQ(){
+  tab="quiz";const t=cur;
+  const pack=(arr,tag)=>sh(arr||[]).map(q=>{const p=Math.random()*4|0;return {k:tag,q:q[0],a:q[1],o:place(q[1],q.slice(2,5),p)}});
+  const rcPack=(t.rc||[]).map(q=>{const p=Math.random()*4|0;return {k:"rc",passage:t.passage,q:t.passage.q,a:q[0],o:place(q[0],q.slice(1,4),p)}});
+  qs=[...pack(t.mcq,"m"),...pack(t.err,"e"),...rcPack,...pack(t.fill,"f"),
+      ...sh(t.ord||[]).map(s=>{const tk=s.match(/[^\s.?!]+|[.?!]/g);let p;do{p=sh(tk.map((w,i)=>({w,i})))}while(p.every((x,i)=>x.i==i));return {k:"o",a:s,tk,pool:p,ans:[]}})];
+  qi=0;sc=0;showQ();
+}
+function showQ(){
+  done=false;const q=qs[qi],n=qs.length;
+  let b=head(3)+`<div class="bar"><i style="width:${qi/n*100}%"></i></div><p class="cnt">ข้อ ${qi+1} / ${n} · ⭐ ${sc}</p>`;
+  if(q.k=="m")b+=`<span class="tag">Multiple Choice</span><h3 class="q">${q.q}</h3><div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="pick(${i})"><b>${"ABCD"[i]}</b>${o}</button>`).join("")}</div>`;
+  else if(q.k=="e")b+=`<span class="tag">Error Identification</span><h3 class="q">${q.q}</h3><div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="pick(${i})"><b>${"ABCD"[i]}</b>${o}</button>`).join("")}</div>`;
+  else if(q.k=="rc")b+=`<div class="passage"><span class="tag">Reading Comprehension</span><div><b>${q.passage.title}</b> — ${q.passage.text}</div></div><h3 class="q">${q.q}</h3><div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="pick(${i})"><b>${"ABCD"[i]}</b>${o}</button>`).join("")}</div>`;
+  else if(q.k=="f")b+=`<span class="tag">Fill in the Blank</span><h3 class="q">${q.q.replace("___",'<span class="blank" id="bl">?</span>')}</h3><div class="opts">${q.o.map((o,i)=>`<button class="chip" onclick="pick(${i})">${o}</button>`).join("")}</div>`;
+  else b+=`<span class="tag">Word Order</span><h3 class="q">เรียงคำให้เป็นประโยค (จุดฟูลสต็อป/เครื่องหมายเป็นปุ่มแยก)</h3><div class="zone" id="zn"></div><div class="zone" id="pl" style="border-style:solid"></div><div class="row"><button class="bt g" onclick="clr()">↺ ล้าง</button><button class="bt ok" id="ck" onclick="chk()">ตรวจคำตอบ</button></div>`;
+  app.innerHTML=b+`<div class="fb" id="fb"></div><div class="row" id="nx"></div>`;
+  if(q.k=="o")drawO();
+}
+function fin(ok,ans){
+  done=true;sc+=ok?1:0;
+  $("#fb").style.color=ok?"var(--ok)":"var(--bad)";
+  $("#fb").textContent=ok?["เยี่ยมมาก! 🎉","ถูกต้อง! ⭐","เก่งสุด ๆ! 🚀","ใช่เลย! 💪"][Math.random()*4|0]:"เกือบแล้ว! จำไว้นะ → "+ans;
+  $("#nx").innerHTML=`<button class="bt" onclick="nextQ()">${qi==qs.length-1?"ดูรางวัล 🏅":"ข้อต่อไป ➜"}</button>`;
+}
+function pick(i){
+  if(done)return;const q=qs[qi],ok=q.o[i]==q.a,bs=[...document.querySelectorAll(".opt,.chip")];
+  bs.forEach((b,k)=>{b.disabled=true;if(q.o[k]==q.a)b.classList.add("good")});
+  if(!ok)bs[i].classList.add("badc");
+  if(q.k=="f")$("#bl").textContent=q.a;
+  fin(ok,q.a);
+}
+function drawO(){
+  const q=qs[qi],tl=(x,f)=>`<button class="tile ${/^[.?!]$/.test(x.w)?"pt":""}" onclick="${f}(${x.i})">${x.w}</button>`;
+  $("#zn").innerHTML=q.ans.map(i=>tl({w:q.tk[i],i},"back")).join("");
+  $("#pl").innerHTML=q.pool.map(x=>q.ans.includes(x.i)?`<button class="tile" disabled>${x.w}</button>`:tl(x,"add")).join("");
+}
+function add(i){if(done)return;qs[qi].ans.push(i);drawO()}
+function back(i){if(done)return;const a=qs[qi].ans;a.splice(a.indexOf(i),1);drawO()}
+function clr(){if(done)return;qs[qi].ans=[];drawO()}
+function chk(){
+  if(done)return;const q=qs[qi];if(q.ans.length<q.tk.length){$("#fb").style.color="var(--bad)";$("#fb").textContent="ยังเรียงไม่ครบนะ ใช้ให้ครบทุกปุ่ม 🙂";return}
+  const ok=q.ans.every((v,k)=>q.tk[v]==q.tk[k]);
+  $("#zn").style.background=ok?"#12a57433":"#e8454b33";$("#ck").disabled=true;fin(ok,q.a);
+}
+function nextQ(){qi++;qi<qs.length?showQ():result()}
+function result(){
+  const p=Math.round(sc/qs.length*100),i=tierOf(p);
+  if(best[cur.id]==null||i<best[cur.id]){best[cur.id]=i;store()}
+  app.innerHTML=head(4)+`<div class="res">${icon(i,110)}<h1>${TIERS[i][2]}</h1><div class="pc">${sc} / ${qs.length}</div><p>${p>=85?"สุดยอด! พร้อมสอบแล้ว 🌟":p>=65?"ดีมาก! ทบทวนอีกนิดจะได้ถ้วย 💪":"ไม่เป็นไร กลับไปอ่านสรุปแล้วลองใหม่ได้เลย 📖"}</p>
+  <div class="row" style="justify-content:center"><button class="bt ok" onclick="startQ()">🔁 ทำใหม่</button><button class="bt g" onclick="tab='learn';lesson()">📖 กลับไปอ่านสรุป</button><button class="bt g" onclick="askPw()">🔒 กลับเมนู (ครู)</button></div></div>`;
+  if(i<=2&&!matchMedia("(prefers-reduced-motion:reduce)").matches)for(let k=0;k<26;k++){const e=document.createElement("span");e.className="cf";e.textContent=["🎉","⭐","✨","🏆"][k%4];e.style.left=Math.random()*100+"vw";e.style.animationDelay=Math.random()*.8+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),3600)}
+}
+function askPw(){
+  const m=document.createElement("div");m.className="md";
+  m.innerHTML=`<div><h3 style="margin:0">🔒 รหัสครู</h3><p style="margin:6px 0 0;color:var(--mut)">ใส่รหัสครูเพื่อกลับสู่เมนูหลัก</p><input id="pw" type="password" autocomplete="off" placeholder="รหัสครู"><div class="fb" id="pe" style="min-height:26px;color:var(--bad);font-size:16px"></div><div class="row" style="margin:0"><button class="bt ok" id="pg">ตกลง</button><button class="bt g" id="pc">ยกเลิก</button></div></div>`;
+  document.body.appendChild(m);const inp=m.querySelector("#pw");inp.focus();
+  const go=()=>{if(inp.value=="KruPang"){m.remove();home()}else{m.querySelector("#pe").textContent="รหัสไม่ถูกต้อง ลองอีกครั้งนะ";inp.value="";inp.focus()}};
+  m.querySelector("#pg").onclick=go;m.querySelector("#pc").onclick=()=>m.remove();inp.onkeydown=e=>{if(e.key=="Enter")go()};
+}
+home();
+</script>
+</body>
+</html>
